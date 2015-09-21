@@ -1,3 +1,3 @@
 Welcome to the elevationApps wiki!
 
-![](https://imgur.com/FwWX4y1)
+![](http://i.imgur.com/QQ4Z3Oq.png)
